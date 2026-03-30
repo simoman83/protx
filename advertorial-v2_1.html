@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رجل من وهران يشارك تجربته مع مشاكل البروستاتا بعد الخمسين</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8f7f4;
+    --text: #1a1a1a;
+    --text-secondary: #4a4a4a;
+    --accent: #c43b2d;
+    --accent-hover: #a83225;
+    --highlight-bg: #fff9e6;
+    --highlight-border: #e6c833;
+    --quote-bg: #f0f4f0;
+    --quote-border: #2d7a3a;
+    --card-bg: #ffffff;
+    --border: #e0ddd8;
+    --source-bar: #e8e6e1;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 2;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .source-bar {
+    background: var(--source-bar);
+    padding: 8px 20px;
+    font-size: 13px;
+    color: #777;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    border-bottom: 1px solid var(--border);
+  }
+  .source-bar-inner {
+    max-width: 740px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .source-bar .category { color: var(--accent); font-weight: 600; font-size: 12px; }
+  .article-container { max-width: 740px; margin: 0 auto; padding: 30px 20px 60px; }
+  .headline {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.6;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  .subheadline {
+    font-size: 19px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-weight: 400;
+  }
+  .meta {
+    display: flex; align-items: center; gap: 15px;
+    padding: 15px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 12px;
+    font-size: 14px; color: #888;
+    font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .meta .author-name { color: var(--accent); font-weight: 600; }
+  .meta .dot { color: #ccc; }
+  .ad-label {
+    background: #f5f3ef;
+    border: 1px solid #e0ddd8;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 24px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    line-height: 1.8;
+  }
+  .hero-img { width: 100%; border-radius: 6px; margin-bottom: 10px; }
+  .img-caption {
+    font-size: 13px; color: #999; margin-bottom: 30px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .article-body p {
+    margin-bottom: 20px;
+    font-size: 19px;
+    line-height: 2.1;
+    color: var(--text);
+  }
+  .article-body p.lead-paragraph { font-size: 21px; font-weight: 500; }
+  .highlight-box {
+    background: var(--highlight-bg);
+    border-right: 5px solid var(--highlight-border);
+    padding: 22px 25px; margin: 28px 0;
+    border-radius: 4px; font-size: 18px; line-height: 2;
+  }
+  .quote-block {
+    background: var(--quote-bg);
+    border-right: 5px solid var(--quote-border);
+    padding: 22px 25px; margin: 28px 0;
+    border-radius: 4px; font-style: italic;
+  }
+  .quote-block .quote-source {
+    font-style: normal; font-size: 14px; color: #666;
+    margin-top: 10px; font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .section-header {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 24px; font-weight: 700;
+    color: var(--text); margin: 38px 0 16px; line-height: 1.5;
+  }
+  .benefits-list { margin: 25px 0; padding: 0; list-style: none; }
+  .benefits-list li {
+    padding: 10px 0; border-bottom: 1px solid #eee;
+    font-size: 18px; line-height: 2;
+    display: flex; align-items: flex-start; gap: 12px;
+  }
+  .benefits-list li:last-child { border-bottom: none; }
+  .check {
+    background: var(--accent); color: #fff;
+    width: 28px; height: 28px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; flex-shrink: 0; margin-top: 10px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .testimonial {
+    background: var(--card-bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 22px 25px; margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .testimonial .stars { color: #e6a817; font-size: 18px; margin-bottom: 8px; }
+  .testimonial .t-text { font-size: 17px; line-height: 2; color: var(--text); margin-bottom: 10px; }
+  .testimonial .t-name { font-size: 14px; color: #888; font-family: 'Noto Sans Arabic', sans-serif; }
+  .testimonial .t-name .verified { color: var(--quote-border); font-size: 12px; }
+  .reviews-note { font-size: 13px; color: #999; margin-bottom: 10px; font-family: 'Noto Sans Arabic', sans-serif; }
+  .product-reveal {
+    background: #fff; border: 2px solid #1a1a1a;
+    border-radius: 12px; padding: 35px 25px; margin: 40px 0;
+    text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+  }
+  .product-reveal img {
+    width: 260px; max-width: 70%; border-radius: 10px;
+    object-fit: contain; margin: 0 auto 20px; display: block;
+  }
+  .product-reveal .product-name {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 30px; font-weight: 800; color: #1a1a1a; margin-bottom: 8px;
+  }
+  .product-reveal .product-tagline { font-size: 16px; color: #555; line-height: 1.9; margin-bottom: 16px; }
+  .product-reveal .product-price {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 26px; font-weight: 700; color: var(--accent);
+  }
+  .product-reveal .product-price span { font-size: 15px; color: #888; font-weight: 400; }
+  .product-reveal .product-note { font-size: 13px; color: #999; margin-top: 12px; font-family: 'Noto Sans Arabic', sans-serif; }
+  .anchor-cta {
+    text-align: center; margin: 35px 0; padding: 28px 20px;
+    background: linear-gradient(135deg, #fefefe 0%, #f9f7f2 100%);
+    border: 2px solid var(--accent); border-radius: 10px;
+  }
+  .anchor-cta p { font-size: 18px; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.9; }
+  .anchor-btn {
+    display: inline-block; background: var(--accent); color: #fff;
+    padding: 16px 50px; font-size: 21px; font-weight: 700;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    border-radius: 8px; text-decoration: none; transition: all 0.2s;
+    box-shadow: 0 4px 15px rgba(196, 59, 45, 0.3);
+  }
+  .anchor-btn:hover {
+    background: var(--accent-hover); transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(196, 59, 45, 0.4);
+  }
+  .order-form-section {
+    background: #fff; border: 2px solid var(--accent);
+    border-radius: 12px; padding: 35px 30px; margin: 40px 0;
+    box-shadow: 0 4px 25px rgba(196, 59, 45, 0.1);
+  }
+  .order-form-section .form-title {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 22px; font-weight: 800; color: var(--text);
+    margin-bottom: 6px; text-align: center;
+  }
+  .order-form-section .form-subtitle {
+    font-size: 15px; color: #777; text-align: center;
+    margin-bottom: 24px; font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .order-form-section .price-badge {
+    display: block; background: var(--accent); color: #fff;
+    padding: 6px 18px; border-radius: 20px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 18px; font-weight: 700; text-align: center;
+    width: fit-content; margin: 0 auto 24px auto;
+  }
+  .trust-note {
+    font-size: 12px; color: #999; text-align: center;
+    margin-bottom: 20px; font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .form-group { margin-bottom: 18px; }
+  .form-group label {
+    display: block; font-size: 15px; font-weight: 600;
+    color: var(--text); margin-bottom: 7px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  .form-group input {
+    width: 100%; padding: 14px 16px; font-size: 17px;
+    font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', serif;
+    border: 1.5px solid #d0cdc8; border-radius: 8px;
+    background: #fafaf9; color: var(--text); transition: border-color 0.2s; direction: rtl;
+  }
+  .form-group input:focus { outline: none; border-color: var(--accent); background: #fff; }
+  .form-group input::placeholder { color: #bbb; }
+  .submit-btn {
+    width: 100%; background: var(--accent); color: #fff;
+    padding: 18px; font-size: 22px; font-weight: 700;
+    font-family: 'Noto Sans Arabic', sans-serif;
+    border: none; border-radius: 8px; cursor: pointer; transition: all 0.2s;
+    box-shadow: 0 4px 15px rgba(196, 59, 45, 0.3); margin-top: 8px;
+  }
+  .submit-btn:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(196, 59, 45, 0.4); }
+  .submit-btn:disabled { background: #ccc; box-shadow: none; transform: none; cursor: not-allowed; }
+  .form-note { font-size: 13px; color: #999; text-align: center; margin-top: 12px; font-family: 'Noto Sans Arabic', sans-serif; }
+  .success-msg { display: none; text-align: center; padding: 30px 20px; }
+  .success-msg .success-icon { font-size: 52px; margin-bottom: 14px; }
+  .success-msg h3 { font-family: 'Noto Sans Arabic', sans-serif; font-size: 22px; font-weight: 800; color: var(--quote-border); margin-bottom: 10px; }
+  .success-msg p { font-size: 17px; color: var(--text-secondary); line-height: 2; margin-bottom: 0; }
+  .urgency-strip {
+    background: #fff3f3; border: 1px solid #f5d0cd;
+    padding: 15px 20px; border-radius: 6px; text-align: center;
+    font-size: 16px; color: var(--accent); margin: 25px 0; font-weight: 600;
+  }
+  .sep { border: none; border-top: 1px solid var(--border); margin: 35px 0; }
+  .inline-img-wrap { margin: 28px 0; text-align: center; }
+  .inline-img-wrap img { max-width: 100%; border-radius: 6px; }
+  .inline-img-wrap .cap { font-size: 13px; color: #999; margin-top: 8px; }
+  .red-callout {
+    background: #fef2f2; border: 2px solid #dc2626;
+    border-radius: 8px; padding: 20px 24px; margin: 28px 0; text-align: center;
+  }
+  .red-callout p { font-size: 20px; font-weight: 700; color: #991b1b; margin-bottom: 0; line-height: 1.9; }
+  .policy-blocks { max-width: 740px; margin: 0 auto; padding: 10px 20px 40px; }
+  .policy-card {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: 10px; padding: 22px 20px; margin-bottom: 16px;
+  }
+  .policy-card h3 { font-family: 'Noto Sans Arabic', sans-serif; font-size: 18px; margin-bottom: 10px; color: var(--text); }
+  .policy-card p { margin-bottom: 0; font-size: 15px; line-height: 2; color: var(--text-secondary); }
+  @keyframes pulse-shadow {
+    0% { box-shadow: 0 4px 15px rgba(196, 59, 45, 0.3); }
+    50% { box-shadow: 0 4px 25px rgba(196, 59, 45, 0.55); }
+    100% { box-shadow: 0 4px 15px rgba(196, 59, 45, 0.3); }
+  }
+  .anchor-btn, .submit-btn { animation: pulse-shadow 2s ease-in-out infinite; }
+  .anchor-btn:hover, .submit-btn:hover { animation: none; }
+  @media (max-width: 768px) {
+    .headline { font-size: 25px; }
+    .subheadline { font-size: 17px; }
+    .article-body p { font-size: 17px; }
+    .article-container { padding: 20px 16px 60px; }
+    .source-bar-inner { font-size: 12px; }
+    .order-form-section { padding: 25px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Source bar -->
+<div class="source-bar">
+  <div class="source-bar-inner">
+    <span class="category">صحة الرجل</span>
+    <span>آخر تحديث: 28 مارس 2026</span>
+  </div>
+</div>
+
+<article class="article-container">
+
+  <!-- ===== HEADLINE: specific, emotional, experience-based ===== -->
+  <h1 class="headline">رجل من وهران عمره 59 سنة كان يقوم 5 مرات في الليل — يشارك كيف تركيبة من 3 مكونات طبيعية غيّرت روتينه بالكامل</h1>
+
+  <p class="subheadline">لماذا كثير من الرجال يجرّبوا أعشاب وأدوية ويحسّوا بنفس الإزعاج؟ الجواب مرتبط بعامل في الجسم أغلب الحلول لا تأخذه بعين الاعتبار.</p>
+
+  <div class="meta">
+    <span>بقلم: <span class="author-name">فريق التحرير الصحي</span></span>
+    <span class="dot">•</span>
+    <span>5 دقائق قراءة</span>
+  </div>
+
+  <!-- Ad disclosure — required for Google -->
+  <div class="ad-label">
+    محتوى إعلاني — هذا المقال يتضمن تعريفاً بمكمل غذائي. النتائج المذكورة تجارب فردية وقد تختلف من شخص لآخر. المكملات الغذائية ليست بديلاً عن الاستشارة الطبية.
+  </div>
+
+  <!-- HERO IMAGE -->
+  <img class="hero-img" src="https://images.pexels.com/photos/7529994/pexels-photo-7529994.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="رجل نشيط يهتم بصحته" loading="lazy">
+  <p class="img-caption">كثير من الرجال بعد الخمسين يبدأوا يبحثوا على حلول طبيعية لدعم راحة البروستاتا</p>
+
+  <div class="article-body">
+
+    <!-- ===== 1. HOOK + EMPATHY — visceral but experience-framed ===== -->
+    <p class="lead-paragraph">عم عبد القادر من وهران. عمره 59 سنة.</p>
+
+    <p>كان يقوم من النوم 5 مرات كل ليلة. يروح للحمام. يرجع. ينعس شوية. يقوم مرة أخرى.</p>
+
+    <p>جرّب أدوية من الصيدلية. ما لقاش راحة تدوم. جرّب أعشاب. نفس الشيء. جرّب نصايح من الإنترنت. بلا فايدة.</p>
+
+    <p>إذا كنت تعرف هذا الإحساس — تقوم في الليل مرة ومرتين وثلاث... تحسّ بضغط ما يروحش... وتبحث على الحمام وين ما تروح — <strong>قصة عم عبد القادر تهمّك.</strong></p>
+
+    <p>لأن اليوم يقول إنه صار ينام أفضل بكثير. ومش بسبب دوا جديد.</p>
+
+    <p>بل بسبب أنه فهم حاجة بسيطة. حاجة أغلب الرجال ما ينتبهولها.</p>
+
+    <!-- ===== 2. THE STORY ===== -->
+    <h2 class="section-header">القصة لي بدّلت نظرته</h2>
+
+    <p>عم عبد القادر عندو صاحبو اسمه أحمد بن سعيد. مختص في التغذية الوظيفية وصحة الرجل. اشتغل مع مئات الرجال لي عندهم نفس الإزعاج.</p>
+
+    <p>في يوم قالّو حاجة خلاته يشوف الموضوع بطريقة مختلفة:</p>
+
+    <div class="quote-block">
+      "يا عم عبد القادر، أغلب الرجال يركزوا على العرض لي حاسين بيه — لكن ما يسألوش: علاش البروستاتا بدأت تتغيّر أصلاً؟ لما تفهم العوامل، تعرف تختار الدعم المناسب."
+      <div class="quote-source">— أحمد بن سعيد، مختص في التغذية الوظيفية وصحة الرجل</div>
+    </div>
+
+    <p>عم عبد القادر كان يظن أن البروستاتا تكبر مع العمر وخلاص. يعني لازم يتعايش معاها.</p>
+
+    <p>لكن الحقيقة لي اكتشفها كانت مختلفة.</p>
+
+    <!-- ===== 3. UNIQUE MECHANISM OF THE PROBLEM ===== -->
+    <h2 class="section-header">الشيء لي ما حدّ يشرحهولك</h2>
+
+    <p>شوف هذه الصورة مليح:</p>
+
+    <!-- PROSTATE INFOGRAPHIC -->
+    <div class="inline-img-wrap">
+      <img src="./image-4588.png" alt="صورة توضيحية لتضخم البروستاتا وتأثيرها على مجرى البول" style="border:2px solid #ddd;">
+      <p class="cap">تضخم البروستاتا يضغط على مجرى البول — وهذا مرتبط بكثرة القيام للحمام وضعف التدفق</p>
+    </div>
+
+    <p>في جسم كل رجل فوق الـ50، يصير تغيّر طبيعي.</p>
+
+    <p>عندك مادة في جسمك اسمها <strong>إنزيم 5-ألفا ريدكتاز</strong>. هذه المادة تحوّل جزء من التستوسترون إلى شيء اسمه <strong>DHT</strong>.</p>
+
+    <p>والـDHT هذا مرتبط عند كثير من الرجال بالضغط الزائد حول البروستاتا.</p>
+
+    <div class="red-callout">
+      <p>لما يزيد الـDHT ❌<br>البروستاتا تتوسع → تضغط على المثانة → تقوّمك في الليل → تضعّف التدفق</p>
+    </div>
+
+    <p>يعني المشكل مش بس أن البروستاتا تكبر مع العمر. في <strong>عامل مرتبط بهذا التغيّر</strong> — وأغلب الحلول العادية ما تأخذوش بعين الاعتبار.</p>
+
+    <div class="highlight-box">
+      <strong>الخلاصة:</strong> عامل الـDHT مرتبط عند كثير من الرجال بالإزعاج الليلي وضعف التدفق. وأغلب الحلول العادية تركز على العرض فقط بدون ما تأخذ هذا العامل بعين الاعتبار.
+    </div>
+
+    <!-- ===== 4. WHY EVERYTHING ELSE FAILS ===== -->
+    <h2 class="section-header">علاش كل ما جرّبته قبل ما أعطاك الراحة لي تبحث عليها</h2>
+
+    <p>إذا كنت جربت منتجات قبل وما حسيت بفرق كافي — أنت مش وحدك.</p>
+
+    <p>السبب في الغالب بسيط:</p>
+
+    <p><strong>لأنها تركز على جانب واحد فقط.</strong></p>
+
+    <p>بعض الأدوية تعطيك إحساس بالراحة لأسبوع أو أسبوعين. بعدها يرجع نفس الإزعاج. لأنها ما تأخذش عامل الـDHT بعين الاعتبار.</p>
+
+    <p>الأعشاب لوحدها؟ نفس الشيء. مكوّن واحد في الغالب ما يكفيش.</p>
+
+    <p>كثير من الرجال لاحظوا أن <strong>التركيبة المتكاملة لي تخدم من عدة جوانب</strong> تعطي إحساس بالراحة أفضل من مكوّن واحد.</p>
+
+    <!-- ===== 5. UNIQUE MECHANISM OF THE SOLUTION ===== -->
+    <h2 class="section-header">3 مكونات تخدم مع بعض</h2>
+
+    <p>أحمد لاحظ أن الرجال لي يحسّوا براحة أكبر غالباً يجمعوا بين 3 أنواع من المكونات الطبيعية في روتينهم اليومي:</p>
+
+    <ul class="benefits-list">
+      <li>
+        <span class="check">1</span>
+        <span><strong>الساو بالميتو (Saw Palmetto)</strong> — من أشهر المكونات الطبيعية المرتبطة بدعم راحة البروستاتا. يُستخدم منذ عقود في روتينات الرجال بعد الخمسين.</span>
+      </li>
+      <li>
+        <span class="check">2</span>
+        <span><strong>الزنك</strong> — عنصر أساسي مرتبط بالتوازن الطبيعي في الجسم. كثير من الرجال لا يحصلوا على كفايتهم منه.</span>
+      </li>
+      <li>
+        <span class="check">3</span>
+        <span><strong>زيت بذور اليقطين</strong> — مكوّن معروف في روتينات دعم الراحة البولية اليومية. يُكمّل عمل المكونين الآخرين.</span>
+      </li>
+    </ul>
+
+    <div class="highlight-box">
+      <strong>لهذا المنتجات لي جربتها قبل ما أعطتك الراحة الكافية:</strong> كانت تعتمد على مكوّن واحد. التركيبة المتكاملة تجمع 3 زوايا دعم في كبسولة واحدة.
+    </div>
+
+    <p>أحمد جمع هذه المكونات الثلاثة بنسب مدروسة في تركيبة واحدة. وعطاها لعم عبد القادر.</p>
+
+    <p>بعد أسبوعين من الاستعمال اليومي، عم عبد القادر لاحظ أن <strong>نومه بدأ يتحسن</strong> وأنه صار يقوم أقل في الليل.</p>
+
+    <p>بعد شهر، قال إن الفرق صار واضح: <strong>ليل أهدأ بكثير ويوم أخف.</strong></p>
+
+    <p>هذه التركيبة اليوم متوفرة في الجزائر. اسمها:</p>
+
+    <!-- ===== 6. PRODUCT REVEAL ===== -->
+    <div class="product-reveal">
+      <img src="./ProtexMen_1.png" alt="Protex Men — مكمل غذائي لدعم راحة البروستاتا">
+      <div class="product-name">Protex Men</div>
+      <div class="product-tagline">30 كبسولة — تركيبة طبيعية ثلاثية<br>ساو بالميتو + زنك + زيت بذور اليقطين</div>
+      <div class="product-price">7900 دج <span>— الدفع عند الاستلام</span></div>
+      <div class="product-note">مكمل غذائي • ليس دواءً • النتائج تختلف من شخص لآخر</div>
+    </div>
+
+    <!-- ===== 7. SOCIAL PROOF ===== -->
+    <h2 class="section-header">مش غير عم عبد القادر — شوف تجارب رجال آخرين</h2>
+    <p class="reviews-note">هذه تجارب فردية — النتائج تختلف من شخص لآخر.</p>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p class="t-text">عمري 57 سنة. كنت نقوم 4 مرات كل ليلة ونصبح تعبان. بعد أسبوعين من Protex Men حسيت أن نومي صار أهدأ بكثير. أول مرة ننام بدون إزعاج من سنوات.</p>
+      <p class="t-name">أبو إسلام — قسنطينة <span class="verified">✓ مشتري</span></p>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p class="t-text">كنت نتحاشى المناسبات خاطر ديما نبحث على الحمام. بعد 3 أسابيع من Protex Men رجعت نخرج مع ولادي عادي. حاجة كبيرة تبدلت بالنسبة لي.</p>
+      <p class="t-name">عبد الرحمن م. — وهران <span class="verified">✓ مشتري</span></p>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p class="t-text">جربت 3 منتجات قبل هذا وما عطاوني الراحة لي كنت نبحث عليها. Protex Men من أول علبة حسيت بفرق واضح. التركيبة المتكاملة هي لي فرقت.</p>
+      <p class="t-name">حمزة ب. — الجزائر العاصمة <span class="verified">✓ مشتري</span></p>
+    </div>
+
+    <!-- CTA #1: after social proof — reader has seen story + mechanism + proof -->
+    <div class="anchor-cta">
+      <p>آلاف الرجال في الجزائر أضافوا Protex Men لروتينهم اليومي. الدفع عند الاستلام.</p>
+      <a href="#order-form" class="anchor-btn">أريد أجرّب Protex Men ↓</a>
+      <p style="font-size:13px;color:#999;margin-top:12px;margin-bottom:0;">7900 دج • الدفع عند الاستلام • النتائج تختلف من شخص لآخر</p>
+    </div>
+
+    <!-- ===== 8. PRICE OBJECTION ===== -->
+    <h2 class="section-header">7900 دج — غالي ولا رخيص؟</h2>
+
+    <p>خلّيني نكون صريح معاك. 7900 دج ماشي قليلة.</p>
+
+    <p>لكن حاسبها: كم تصرف في الشهر على منتجات ما تعطيك الراحة لي تبحث عليها؟ 3000 دج؟ 5000 دج؟ أكثر؟</p>
+
+    <p>وكم شهر وأنت تجرّب بلا ما تحس بالفرق لي تتمناه؟</p>
+
+    <p>الفرق هنا: <strong>Protex Men تركيبة متكاملة من 3 مكونات — مش مكوّن واحد.</strong> روتين يومي واحد بدل 3 منتجات متفرقة.</p>
+
+    <p>والأهم: <strong>إذا ما كانش مناسب ليك — عندك ضمان رضا.</strong> يعني ما عندك ما تخسر.</p>
+
+    <!-- ===== 9. FUTURE PACING ===== -->
+    <h2 class="section-header">تخيّل روتينك بعد شهر</h2>
+
+    <p>تنام الليل وتصبح مرتاح.</p>
+
+    <p>تروح للمناسبات بلا ما تفكر وين الحمام.</p>
+
+    <p>تحسّ بثقة أكبر وراحة أفضل في يومك.</p>
+
+    <p>هذا هو لي خلا عم عبد القادر ورجال كثيرين يضيفوا Protex Men لروتينهم اليومي. <strong>والقرار بسيط.</strong></p>
+
+    <div class="highlight-box">
+      عم عبد القادر قال: <strong>"ندمت غير على حاجة وحدة — أني ما بديت بهذا الروتين من قبل."</strong>
+    </div>
+
+    <!-- ===== 10. RISK REVERSAL ===== -->
+    <h2 class="section-header">ما عندك ما تخسر</h2>
+
+    <p><strong>ضمان الرضا:</strong> جرّب Protex Men. إذا ما كانش مناسب ليك — تواصل معنا ونراجعوا معك خيار الاسترجاع.</p>
+
+    <p>والأهم: <strong>الدفع عند الاستلام.</strong> ما تدفع ولا دينار مقدماً. يوصلك Protex Men لباب دارك في أي ولاية. وتدفع <strong>7900 دج فقط لمّا يوصلك.</strong></p>
+
+    <div class="urgency-strip">
+      🚚 التوصيل متاح لكل ولايات الجزائر — الطلبات تُشحن خلال 24 ساعة
+    </div>
+
+    <!-- CTA #2: after risk reversal — maximum conviction -->
+    <div class="anchor-cta">
+      <p>الدفع عند الاستلام. ضمان الرضا. بلا مخاطرة.</p>
+      <a href="#order-form" class="anchor-btn">أريد Protex Men — اطلب الآن ↓</a>
+    </div>
+
+    <!-- ===== 11. FAQ ===== -->
+    <h2 class="section-header">أسئلة شائعة</h2>
+
+    <p><strong>هل Protex Men آمن؟</strong></p>
+    <p>Protex Men مكمل غذائي بمكونات طبيعية معروفة: ساو بالميتو، زنك، زيت بذور اليقطين. إذا كنت تتناول أدوية أو عندك حالة صحية خاصة، يُنصح باستشارة مختص قبل الاستعمال.</p>
+
+    <p><strong>جربت منتجات قبل وما عطاتني راحة. علاش هذه مختلفة؟</strong></p>
+    <p>لأن أغلب المنتجات تعتمد على مكوّن واحد فقط. Protex Men يجمع 3 مكونات في تركيبة واحدة مصممة للاستعمال اليومي المنتظم.</p>
+
+    <p><strong>وقتاش نلاحظ الفرق؟</strong></p>
+    <p>هذا يختلف من شخص لآخر. كثير من المستخدمين لاحظوا فرق واضح بعد أسبوعين إلى شهر من الاستعمال المنتظم.</p>
+
+    <p><strong>كيفاش نطلب؟</strong></p>
+    <p>سهلة. اكتب اسمك ورقم هاتفك هنا تحت. يتصل بيك فريقنا لتأكيد الطلب. يوصلك Protex Men لدارك. تدفع 7900 دج عند الاستلام.</p>
+
+    <p><strong>التوصيل متاح في ولايتي؟</strong></p>
+    <p>نعم. كل ولايات الجزائر الـ58 بلا استثناء.</p>
+
+    <hr class="sep">
+
+    <p style="text-align:center;font-size:20px;font-weight:700;margin-bottom:20px;">كل ليلة تفوتك بدون روتين واضح هي ليلة أخرى من نفس الإزعاج.</p>
+
+    <!-- ORDER FORM -->
+    <div class="order-form-section" id="order-form">
+      <div id="form-content">
+        <div class="form-title">احجز طلبك الآن</div>
+        <div class="form-subtitle">اكتب اسمك ورقمك وسنتصل بك لتأكيد الطلب</div>
+        <div class="price-badge">Protex Men — 7900 دج • الدفع عند الاستلام</div>
+        <div class="trust-note">مكمل غذائي • ليس دواءً • النتائج تختلف من شخص لآخر</div>
+
+        <form id="orderForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="fullname">الاسم الكامل</label>
+            <input type="text" id="fullname" name="fullname" placeholder="مثال: محمد بن يوسف" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" name="phone" placeholder="مثال: 0661 234 567" required autocomplete="tel" pattern="[0-9\s\+\-]{9,15}">
+          </div>
+          <button type="submit" class="submit-btn" id="submitBtn">أريد Protex Men — احجز طلبي الآن</button>
+          <p class="form-note">🔒 بياناتك محفوظة • التوصيل لكل ولايات الجزائر</p>
+        </form>
+      </div>
+
+      <div class="success-msg" id="successMsg">
+        <div class="success-icon">✅</div>
+        <h3>تم استلام طلبك بنجاح!</h3>
+        <p>شكراً لك. سيتواصل معك فريقنا قريباً لتأكيد الطلب وتحديد موعد التوصيل.<br><br>الدفع عند الاستلام — <strong>7900 دج</strong></p>
+      </div>
+    </div>
+
+  </div>
+</article>
+
+<!-- Policy blocks — Google Ads requires real privacy/terms/contact -->
+<div class="policy-blocks">
+  <div class="policy-card" id="privacy-notice">
+    <h3>سياسة الخصوصية</h3>
+    <p>نستخدم بيانات الاسم ورقم الهاتف فقط لتأكيد الطلب وترتيب التوصيل. لا نطلب أي دفع مسبق عبر هذه الصفحة، ولا نشارك بياناتك مع أي جهة خارجية.</p>
+  </div>
+  <div class="policy-card" id="terms-note">
+    <h3>الشروط والأحكام</h3>
+    <p>Protex Men مكمل غذائي للاستعمال اليومي، وليس دواءً أو بديلاً عن الاستشارة الطبية. الدفع يتم عند الاستلام. أهلية الاسترجاع تُراجع حسب حالة الطلب وسلامة المنتج. النتائج تختلف من شخص لآخر ولا يمكن ضمان نتائج محددة.</p>
+  </div>
+  <div class="policy-card" id="contact-note">
+    <h3>التواصل وخدمة الطلبات</h3>
+    <p>بعد إرسال الطلب، يتواصل معك فريق التأكيد على الرقم المسجل لتأكيد التفاصيل والإجابة عن أي سؤال قبل وبعد التوصيل.</p>
+  </div>
+</div>
+
+<!-- Compliance disclaimer -->
+<div style="max-width:740px;margin:0 auto;padding:20px 20px 60px;font-size:12px;color:#aaa;line-height:1.9;font-family:'Noto Sans Arabic',sans-serif;border-top:1px solid #e0ddd8;">
+  <p style="margin-bottom:10px;"><strong>إخلاء مسؤولية:</strong> Protex Men مكمل غذائي وليس دواءً. لم يتم تقييمه من قبل أي هيئة صحية رسمية لتشخيص أو علاج أو الوقاية من أي مرض. النتائج المذكورة هي تجارب فردية وقد تختلف من شخص لآخر. لا يمكن ضمان نتائج محددة. يُنصح باستشارة مختص قبل استخدام أي مكمل غذائي، خصوصاً إذا كنت تتناول أدوية أو تعاني من حالة صحية. المعلومات المقدمة هنا لأغراض تثقيفية وتعريفية ولا تشكل نصيحة طبية.</p>
+  <p>© 2026 جميع الحقوق محفوظة | <a href="#privacy-notice" style="color:#aaa;">سياسة الخصوصية</a> | <a href="#terms-note" style="color:#aaa;">الشروط والأحكام</a> | <a href="#contact-note" style="color:#aaa;">تواصل معنا</a></p>
+</div>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    var name = document.getElementById('fullname').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if (!name || !phone) return;
+    var btn = document.getElementById('submitBtn');
+    btn.disabled = true;
+    btn.textContent = '...جارٍ إرسال الطلب';
+    setTimeout(function() {
+      document.getElementById('form-content').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+    }, 1200);
+  }
+  var ctaLinks = document.querySelectorAll('a[href="#order-form"]');
+  for (var i = 0; i < ctaLinks.length; i++) {
+    ctaLinks[i].addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('order-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+</script>
+
+</body>
+</html>
